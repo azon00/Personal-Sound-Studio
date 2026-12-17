@@ -43,7 +43,7 @@ Most equalizers assume both of your ears hear identically. In real life — espe
 ---
 
 ### Pro Edition (Optional One-Time Lifetime Unlock)
-* **Built-In 64-Bit Hi-Res Lossless Player (`WASAPI Exclusive` & `Shared`)** — plays `.flac`, `.wav`, `.wv` (WavPack), `.ape` (Monkey's Audio), `.mp3`, `.m4a`, `.aac`, `.ogg`, `.aiff`, gapless `.cue` images, `.m3u8` playlists, and synced `.lrc` lyrics, with automatic repair of legacy Cyrillic tags and live `Input → Output · Mode` signal-path diagnostics.
+* **Built-In 64-Bit Hi-Res Lossless Player (`WASAPI Exclusive` & `Shared`)** — plays `.flac`, `.wav`, `.wv` (WavPack), `.ape` (Monkey's Audio), `.mp3`, `.m4a`, `.aac`, `.ogg`, `.aiff`, gapless `.cue` images, `.m3u8` playlists, and synced `.lrc` lyrics, with automatic repair of legacy Cyrillic tags.
 * **Live Audio Bridge** — route any desktop or streaming app through a virtual audio cable into the internal 64-bit DSP engine and straight out to your USB DAC in `WASAPI Exclusive` mode (without Equalizer APO).
 * **Dual-Channel 12×2 Studio Console (24 Faders)** — independent Left and Right 12-band parametric channels, interactive response curve, Pultec-style low-end contour, Baxandall tilt, headphone crossfeed, and studio soft-clipping.
 * **Hardware DAC Parametric EQ Export** — folds all three layers (*Headphone AutoEq + Personal L/R Hearing Passport + Console Tuning*) into clean 10-band Left/Right parametric EQ files ready to import into external DSP DACs and hardware equalizers.
@@ -84,6 +84,6 @@ Most equalizers assume both of your ears hear identically. In real life — espe
 
 This repository serves as the **public feedback hub and issue tracker** for Personal Sound Studio. Honest critique from headphone listeners, USB DAC owners, and musicians is hugely appreciated!
 
-* **Report a bug or suggest an improvement:** open an issue in the [**Issues**](../../issues) tab *(tip: in **Settings** or **Help**, click **📋 Copy diagnostics** to paste your exact audio chain summary in one click)*.
+* **Report a bug or suggest an improvement:** open an issue in the [**Issues**](../../issues) tab and mention your Windows version and audio output device / DAC.
 * **Quick feedback form:** https://forms.gle/SDDh1ymc6GRZZdNZ7
 * **Download on Microsoft Store:** https://apps.microsoft.com/detail/9NJ0RC67VT6C
