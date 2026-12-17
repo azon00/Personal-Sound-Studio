@@ -26,6 +26,24 @@ Most equalizers assume both of your ears hear identically. In real life — espe
 
 ---
 
+## Why a Complete Studio Instead of Just a Preset Generator?
+
+At first glance, one might ask: *"Why not just build a tiny hearing-test utility that exports a static EQ preset file for a DAC or Equalizer APO, and leave playback to other software?"*
+
+In practice, a simple "preset generator" immediately hits four real-world walls on Windows — and solving them step by step is how Personal Sound Studio took shape:
+
+1. **95% of DACs and PC outputs have no onboard Left/Right PEQ memory.**
+   Hardware 10-band parametric EQ with independent Left and Right channels exists on only a handful of specialized DSP DACs. The vast majority of listeners use standard USB DACs without onboard DSP, studio audio interfaces, laptop/motherboard headphone jacks, or Bluetooth headphones. They have nowhere to "upload a preset into hardware" — the dual-channel calibration has to run reliably on the PC in real time.
+2. **The Windows `WASAPI Exclusive` catch-22 (why the built-in 64-bit Player & Live Bridge exist).**
+   System-wide Equalizer APO works great for everyday Windows audio (and Base sets it up in one click). However, the moment an audiophile switches a music player to **`WASAPI Exclusive`** to bypass the Windows mixer and feed native sample rates straight to an external USB DAC, **Windows automatically bypasses Equalizer APO and all system audio effects**. Without an internal 64-bit engine, you were forced to choose: *either* bit-clean `WASAPI Exclusive` **without** your hearing and headphone calibration, *or* your calibration **locked inside** the Windows Shared mixer. Our built-in **64-bit Hi-Res Player** and **Live Audio Bridge** eliminate that trade-off — running your full Left/Right calibration *inside* a direct `WASAPI Exclusive` path.
+3. **Human hearing cannot be tuned "blindly from numbers" without live music and loudness-matched A/B.**
+   A quiet tone test is only a starting baseline. Once you play real familiar recordings, 100% textbook compensation often feels too sharp for the brain (which has adapted over years) and needs to be smoothly dialed back to a natural **60–75% Hearing Strength** while listening. Vocals need real-time L/R stage centering, harsh recordings need a quick notch, and quiet late-night listening needs Fletcher–Munson low-volume compensation. Above all, without **instant loudness-matched Before/After comparison**, the ear is always tricked into thinking *"louder = better"*. Static file export cannot give you that live tuning loop.
+4. **Two clean tiers — zero bloat for casual users, full control for enthusiasts.**
+   * If you only want effortless "set and forget" correction across Windows, the **free Base edition** keeps the interface clean, hands the curve to Equalizer APO, and rests in the system tray at **0% idle CPU**.
+   * If you own a local lossless library (`.flac`, `.wv`, `.ape`, `.cue`), want `WASAPI Exclusive` for streaming apps via Live Bridge, want a 24-fader `12L + 12R` studio console, or **do** own a DSP-equipped DAC and want all three layers (*AutoEq + Personal L/R Hearing + Console Tilt*) folded into a ready-to-import hardware PEQ file — **Pro** gives you everything inside one self-contained ~58 MB desktop app (smaller than a single browser tab).
+
+---
+
 ## Key Capabilities
 
 ### Free Base Edition (Free Forever)
