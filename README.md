@@ -14,11 +14,11 @@
 
 ---
 
-## Why Personal Sound Studio Exists
+## How Do You Unite Great Audio Gear, the Nuances of Your Hearing, and Full, Lifelike Sound?
 
-Most equalizers assume both of your ears hear identically. In real life — especially after age 35–40, or after years of playing live music and working around instruments — our left and right ears almost always develop subtle frequency differences: one ear dips slightly at 2–6 kHz, stereo vocals drift off-center, familiar albums sound duller, or certain upper-mid frequencies become fatiguing.
+Perfectly uniform, symmetrical hearing almost never exists — each of us has individual left/right nuances and gradual shifts over the years (especially after age 35–40 or years around live instruments and studio monitoring) that no audio hardware knows about. That is why even excellent headphones or speakers often fail to reveal the full richness of sound on their own: stereo vocals drift off-center, air and fine detail slip away, and ordinary single-curve equalizers only cause fatigue.
 
-**Personal Sound Studio** was built from scratch for real human ears on Windows 10 & 11:
+**Personal Sound Studio** maps your real hearing profile and gently aligns any Windows 10/11 setup with it — from your favorite headphones (paired with measured calibration from the built-in offline database of **11,081 AutoEq models**) to desktop studio monitors, speakers, and movies or TV played from your PC:
 - **100% Free Base Edition** — no ads, no account, no subscription, runs completely offline.
 - **Optional One-Time Pro Unlock ($9.99 lifetime)** — includes a safe **5-minute interactive Pro UI preview** right inside the free app so you can explore every control before deciding.
 
