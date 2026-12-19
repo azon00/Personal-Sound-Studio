@@ -90,6 +90,27 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
 
 ---
 
+## Quick Guide: What You Need for Each Setup (PC, Smartphone, TV)
+
+* **Windows 10 / 11 PC or Laptop:**
+  *What you need:* just the free app + any headphones (wired or wireless Bluetooth) or any desktop speakers / studio monitors. Nothing extra to buy.
+* **Already have a clinical audiogram printout from an audiologist?**
+  *What you need:* open manual audiogram entry in the app and type in your numbers in one minute (or take the guided home headphone check from scratch).
+* **Android Smartphone (no extra hardware):**
+  *What you need:* calibrate on PC → export the `.txt` preset file from the Export tab (`Pro`) → import it on your phone into *Poweramp Equalizer* or *Wavelet*.
+* **iPhone (or any phone with full independent Left / Right ear processing):**
+  *What you need:* calibrate on PC → load the dual-channel `L/R` preset file (`Pro`) into a pocket Bluetooth DSP DAC with onboard memory (such as *Qudelix-5K*) → plug in wired headphones.
+* **TV connected to a PC (movies & YouTube played from Windows):**
+  *What you need:* an `HDMI` cable from PC to TV + the free app (speech clarity and night loudness profiles work right away).
+* **Standalone Smart TV (no PC) — listening with headphones:**
+  *What you need:* a pocket Bluetooth DSP DAC (*Qudelix-5K*) preloaded with your `L/R` preset (`Pro`) + wired headphones (pairs wirelessly to the TV's Bluetooth across the room).
+* **Standalone Smart TV (no PC) — listening through external speakers:**
+  *What you need:* a compact streamer/processor with onboard 10-band `L/R` PEQ between the TV's optical output and your speakers/amp (such as *WiiM Pro* or *miniDSP*) + the exported `LEFT / RIGHT` preset files (`Pro`).
+* **How much hearing asymmetry / loss can it compensate?**
+  *Effective range:* age-related or musician hearing shifts, left/right ear asymmetry, and mild-to-moderate acoustic trauma (dips up to **`30–35 dB`**, compensated safely without blasting volume, plus targeted notch cuts for painful/harsh frequencies). Severe hearing loss (`50+ dB`) requires a medical hearing aid with multi-band WDRC compression.
+
+---
+
 ## Privacy & Architecture
 
 * **Offline by default** — zero telemetry, zero ads, zero cloud accounts. Your hearing profiles stay locally in `%LOCALAPPDATA%\PersonalSoundStudio3\profiles.json` (with automatic rolling backups).
