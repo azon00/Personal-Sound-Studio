@@ -1,7 +1,7 @@
 <div align="center">
   <img src="screenshots/logo.png" alt="Personal Sound Studio Logo" width="110" />
   <h1>Personal Sound Studio</h1>
-  <p><strong>Personal Left/Right Hearing Calibration · 11,081 AutoEq Headphone Profiles · 64-Bit Studio Equalizer, Lossless WASAPI Player &amp; Live Audio Bridge for Windows 10/11</strong></p>
+  <p><strong>Personal Left/Right Hearing Calibration · 11,081 AutoEq Headphone Profiles · LiveMaster Per-Song/Album Sound &amp; 64-Bit Lossless WASAPI Studio for Windows 10/11</strong></p>
   <p>
     <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="README_RU.md"><strong>🇷🇺 Читать на русском</strong></a>
   </p>
@@ -23,6 +23,16 @@ Perfectly uniform, symmetrical hearing almost never exists — each of us has in
 - **Optional One-Time Pro Unlock ($9.99 lifetime)** — includes a safe **5-minute interactive Pro UI preview** right inside the free app so you can explore every control before deciding.
 
 ![Studio Console & 64-Bit Player](screenshots/screen1.png)
+
+### What's New in v3.2 — `✦ LiveMaster`, Borderless PiP & Waveform Player
+* **`✦ LiveMaster` (Step-by-Step Sound Sculpting, Per-Song/Album Memory & `.livemaster` Sharing):**
+  * **Step-by-step comparison (`0 · Base → Step 1 → Step 2…`):** capture multiple tuning takes while a song plays, jump between them in 1 click without losing later steps, read exact frequency changes as color-coded chips (`2.2K Hz (Vocals) +2.0 dB`), and see the previous step as a dashed ghost curve on the EQ chart *(step sculpting is free in Base!)*.
+  * **Automatic per-song (`🎵`) & per-album (`💿`) memory (`Pro`):** assign a custom sound to an individual track (even inside a single `.cue` image) or an entire album; when an ordinary track plays next, your general preset returns automatically.
+  * **Shareable 3 KB `.livemaster` files (`Pro`):** drop a `.livemaster` file into an album folder (just like `.cue` or `.lrc`) or send it to a friend — because Layer 1 (*Hearing Passport*) and Layer 2 (*Headphone AutoEq*) are separate from Layer 3 (*LiveMaster*), your artistic mastering of a concert plays cleanly on top of **their** own ears and **their** headphones without ever modifying audio files!
+* **One-Click `↺ Reset` Button:** revert any Quick Timbre or 12×2 console slider tweaks back to the active preset in a single click.
+* **True Borderless Picture-in-Picture (PiP) Window:** floating edge-to-edge live spectrum, 3D MilkDrop 2 shaders, and floating Album Cover mode with auto-hiding translucent controls.
+* **Modular `⚙ Player` Customizer:** high-contrast 60/120 FPS waveform seekbar, by-ear `A–B` segment loop, click-free micro-fade, full-window Album Cover Showcase, and instant playlist search.
+* **Cleaner 3-Tab Header & Streamlined Tray Remote:** clutter-free navigation (`Home · Player & Sound · ⚙ System`) and a redesigned tray console with 1-click loudness-matched `Before / After`.
 
 ---
 
@@ -61,11 +71,12 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
 ---
 
 ### Pro Edition (Optional One-Time Lifetime Unlock)
-* **Built-In 64-Bit Hi-Res Lossless Player (`WASAPI Exclusive` & `Shared`)** — plays `.flac`, `.wav`, `.wv` (WavPack), `.ape` (Monkey's Audio), `.mp3`, `.m4a`, `.aac`, `.ogg`, `.aiff`, gapless `.cue` images, `.m3u8` playlists, and synced `.lrc` lyrics, with automatic repair of legacy Cyrillic tags.
+* **Built-In 64-Bit Hi-Res Lossless Player (`WASAPI Exclusive` & `Shared`)** — plays `.flac`, `.wav`, `.wv` (WavPack), `.ape` (Monkey's Audio), `.mp3`, `.m4a`, `.aac`, `.ogg`, `.aiff`, gapless `.cue` images, `.m3u8` playlists, and synced `.lrc` lyrics, with modular `⚙ Player` upgrades: **60/120 FPS waveform seekbar**, **by-ear `A–B` segment loop**, **click-free micro-fade**, **full-window Album Cover Showcase**, and **instant playlist search**.
+* **`✦ LiveMaster` Library Memory & `.livemaster` Sidecar Sharing** — bind custom sound curves to individual songs (`🎵`) or full albums (`💿`) with portable track fingerprints and automatic return to your general preset, plus export/import or folder auto-pickup of 3 KB `.livemaster` files.
 * **Live Audio Bridge** — route any desktop or streaming app through a virtual audio cable into the internal 64-bit DSP engine and straight out to your USB DAC in `WASAPI Exclusive` mode (without Equalizer APO).
-* **Dual-Channel 12×2 Studio Console (24 Faders)** — independent Left and Right 12-band parametric channels, interactive response curve, Pultec-style low-end contour, Baxandall tilt, headphone crossfeed, and studio soft-clipping.
+* **Dual-Channel 12×2 Studio Console (24 Faders)** — independent Left and Right 12-band parametric channels, interactive response curve with ghost step comparison, Pultec-style low-end contour, Baxandall tilt, headphone crossfeed, and studio soft-clipping.
 * **Hardware DAC Parametric EQ Export** — folds all three layers (*Headphone AutoEq + Personal L/R Hearing Passport + Console Tuning*) into clean 10-band Left/Right parametric EQ files ready to import into external DSP DACs and hardware equalizers.
-* **3D MilkDrop 2 Shader Visualizer & 5 Tactile Hardware Skins** — *Obsidian Studio*, *Braun Daylight*, *Titanium & Ice*, *Vintage 70s Silver*, and *Tube Glass*, plus a floating always-on-top Mini Player bar.
+* **Borderless Picture-in-Picture 3D MilkDrop 2 Visualizer & 5 Tactile Hardware Skins** — *Obsidian Studio*, *Braun Daylight*, *Titanium & Ice*, *Vintage 70s Silver*, and *Tube Glass*, plus floating Album Cover PiP and Mini Player bar.
 
 ![Detached 60 FPS Live Spectrum & MilkDrop 2 Visualizer](screenshots/screen5.png)
 ![Inline MilkDrop 2 Shader Bar](screenshots/screen6.png)
@@ -79,10 +90,12 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
 | Left/Right Hearing Passport, Stage Centering, Harshness & DIN Check | ✅ | ✅ |
 | Offline AutoEq Database (11,081 Headphone Models) | ✅ (1 active model) | ✅ (Multi-device rack) |
 | System-Wide Windows Audio via Equalizer APO | ✅ | ✅ |
-| Quick Instrument Timbre Sliders & Protected Factory Presets | ✅ | ✅ |
-| 60 FPS Spectrum, 1970s Analog VU Meters & Built-In Patterns | ✅ | ✅ |
+| Quick Instrument Timbre Sliders, One-Click `↺ Reset` & Protected Factory Presets | ✅ | ✅ |
+| `✦ LiveMaster` Step-by-Step Sculpting & Frequency-Change Chips | ✅ | ✅ |
+| `✦ LiveMaster` Auto Per-Song / Per-Album Memory & `.livemaster` Sharing | — | ✅ |
+| 60 FPS Borderless PiP Spectrum, 1970s Analog VU Meters & Built-In Patterns | ✅ | ✅ |
 | 5-Minute Interactive Pro Interface Preview | ✅ | — |
-| 64-Bit Hi-Res Lossless Player (`.flac`, `.wv`, `.ape`, `.wav`, gapless `.cue`) | — | ✅ |
+| 64-Bit Hi-Res Player (`.flac`, `.wv`, `.ape`, `.cue`, Waveform, `A–B` Loop) | — | ✅ |
 | Live Audio Bridge (`WASAPI Exclusive` for streaming apps) | — | ✅ |
 | 12×2 Independent Left/Right Studio Fader Console & Curve Editor | — | ✅ |
 | 3D MilkDrop 2 Preset Pack & All 5 Hardware Skins | — | ✅ |
