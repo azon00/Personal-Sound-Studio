@@ -100,12 +100,15 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
   *What you need:* calibrate on PC → export the `.txt` preset file from the Export tab (`Pro`) → import it on your phone into a system equalizer app that supports preset import (such as free *Wavelet* or *Poweramp Equalizer*).
 * **iPhone (or any phone with full independent Left / Right ear processing):**
   *What you need:* calibrate on PC → load the exported preset file (`Pro`) into any compatible pocket Bluetooth DAC or compact `USB-C` DSP adapter with onboard parametric EQ (`PEQ`) memory (available across budget and audiophile tiers) → plug in headphones.
-* **TV connected to a PC (movies & YouTube played from Windows):**
-  *What you need:* an `HDMI` cable from PC to TV + the free app (speech clarity and night loudness profiles work right away).
-* **Standalone Smart TV (no PC) — listening with headphones:**
-  *What you need:* any pocket Bluetooth DAC/receiver with onboard `PEQ` memory preloaded with your preset (`Pro`) + headphones (pairs wirelessly to the TV's Bluetooth across the room).
-* **Standalone Smart TV (no PC) — listening through external speakers:**
-  *What you need:* any compact streamer, audio adapter, or desktop DAC with onboard `L/R` parametric EQ (`PEQ`) connected between the TV's optical output and your speakers/amp + the exported `LEFT / RIGHT` preset files (`Pro`).
+* **TV connected to a PC or compact Windows Mini-PC (via HDMI):**
+  *How it works:* movies, YouTube, and IPTV run on the PC / silent Windows Mini-PC next to the TV, while the TV acts as the big screen and speakers.
+  *What you need:* an `HDMI` cable to the TV + the free app (full independent `L/R` ear calibration, speech clarity, night mode, and any Bluetooth headphones paired to the Mini-PC work natively).
+* **TV with an Android TV / Google TV Box (watching YouTube, IPTV, and movies through the box):**
+  *What you need:* set the box's audio output to `PCM (Stereo)` → install a preset-capable equalizer app (*Wavelet* or *Poweramp Equalizer*) on the box → load your exported preset file (`Pro`).
+* **Standalone Smart TV / Cable TV (built-in TV channels & apps):**
+  *Via a nearby laptop or Windows Mini-PC (no DSP DAC needed):* connect the TV's audio output to a stereo `Line-In` (or inexpensive USB `Line-In` / optical capture input) on the Mini-PC → turn on **Live Audio Bridge** (`Pro`), and the Mini-PC processes the TV audio in real time out to your speakers or headphones.
+  *No PC (standalone with headphones):* any pocket Bluetooth DAC/receiver with onboard `PEQ` memory preloaded with your preset (`Pro`) + headphones (pairs wirelessly to the TV's Bluetooth).
+  *No PC (standalone with external speakers):* a compact audio adapter or streamer with onboard `L/R` parametric EQ (`PEQ`) placed between the TV's optical audio output and your speakers/amp + the exported `LEFT / RIGHT` preset files (`Pro`).
 * **How much hearing asymmetry / loss can it compensate?**
   *Effective range:* age-related or musician hearing shifts, left/right ear asymmetry, and mild-to-moderate acoustic trauma (dips up to **`30–35 dB`**, compensated safely without blasting volume, plus targeted notch cuts for painful/harsh frequencies). Severe hearing loss (`50+ dB`) requires a medical hearing aid with multi-band WDRC compression.
 
