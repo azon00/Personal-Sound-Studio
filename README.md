@@ -26,24 +26,22 @@ Perfectly uniform, symmetrical hearing almost never exists — each of us has in
 
 ---
 
-## What's New in v3.3 — Detachable Precision PEQ, Offline Audio Export, Studio Playlist & Dual PiP
+## What's New in v3.4 — Compact Hi-Fi Minimalism, Native RFC 9639 FLAC Decoder, Library Tree & 6 Skins
 
+* **Compact Hi-Fi Minimalism & Quick `◐ View ▾` Menu (`Base` & `Pro`):**
+  * Redesigned slim player deck, crisp thin typography, and unified left-anchored navigation `[ Home ] [ Player & Sound ] [ System ]` — fitting the player deck, inline playlist, 12×2 console, and live visualizer on a single monitor screen.
+  * Quick **`◐ View ▾`** popover in the top-right: **6 hardware skins** (including the new free *DarkOne Graphite*), `70–150%` UI scaling, density toggle, and Always-on-Top mode.
+  * Native bit-exact **RFC 9639 FLAC decoder** for zero-sample `.FLAC` and `.CUE` seeking, silky-smooth `60/120 FPS` waveform rendering across all light and dark themes, and a free-floating draggable **`📌 Mini-bar`**.
+* **Upgraded Playlist with Built-In `📚 Library` Folder Tree (`Pro`):**
+  * Multi-level music folder browser directly inside both inline and detached (`⤢`) playlist windows, smart alphabetical & folder sorting, optional `1–5 ★` ratings, and 1-click Clear with instant Undo.
 * **Large Detachable 12-Band `⤢ Precision PEQ` Window (`Pro`):**
-  * **1 Hz & 0.1 dB studio resolution** across 6 filter shapes (*Peak / Bell*, *Low Shelf*, *High Shelf*, *High-Pass*, *Low-Pass*, and surgical *Notch*), with **40-step Undo/Redo** and right-click instant node reset.
-  * **Independent L/R and `Mid / Side` processing:** sculpt center vocals (*Mid*) separately from wide room ambience and guitars (*Side*).
-  * **`🎧 Frequency Audition` & Live RTA with Peak Hold:** hold `Alt` while dragging any node to solo that narrow frequency band and pinpoint harsh resonances by ear, backed by a real-time RTA spectrum analyzer with peak frequency readouts.
-* **Offline 64-Bit Audio Copy Renderer for Car & Smartphone (`Pro`):**
-  * Inside `✦ LiveMaster`, click **`💾 Save audio copy...`** to export the current song, selected tracks, or an entire album (including automatic `.CUE` image splitting) to **FLAC (16/24-bit)**, **WAV (24/32-bit Float)**, or **MP3 (320 kbps)** with tags and cover art preserved.
-  * Choose exactly which calibration layers to bake into the new files (*Equalizer / LiveMaster*, *Personal Left/Right Hearing Passport*, and/or *Headphone AutoEq*).
-  * **Smart double-processing protection (`.pss-rendered.json`):** your original music files remain 100% untouched, and when you play a rendered folder back inside Personal Sound Studio, already-baked layers automatically bypass to `0 dB` so sound is never processed twice.
-* **Overhauled Studio Playlist (Inline Drawer & Detachable Translucent Window):**
-  * Named custom playlist tabs (`Main`, `♥ Favorites`, and user playlists), collapsible Hi-Res album groups with `FLAC` / `24/96` badges, customizable crisp columns, legacy Cyrillic ID3 tag auto-repair, and a pinned **Now Playing** locator with high-contrast highlighting and an animated 4-bar equalizer.
-* **Two Independent Simultaneous Picture-in-Picture (PiP) Windows:**
-  * Float **both** the borderless 60 FPS **MilkDrop 2 3D Visualizer PiP** and a dedicated borderless **Album Cover PiP** window on your desktop at the same time — alongside the detachable Playlist window and compact system-tray mini-controller.
+  * **1 Hz & 0.1 dB studio resolution** across 6 filter shapes (*Peak / Bell*, *Low Shelf*, *High Shelf*, *High-Pass*, *Low-Pass*, and surgical *Notch*), independent **`L/R` and `Mid / Side`** modes, **`🎧 Frequency Audition` (`Alt`)**, live RTA Peak Hold, and 40-step Undo/Redo.
+* **Incremental `✦ LiveMaster` Step Journal & Offline Car/Phone Audio Renderer (`Pro`):**
+  * Clear step-by-step journal (showing your origin preset on Step `0` plus clean per-step deltas) and 64-bit export to **FLAC / WAV / M4A (AAC) / MP3** (including `.CUE` splitting, `1:1` pure conversion, and `.pss-rendered.json` double-processing protection).
 
+![Incremental LiveMaster Step Journal & Per-Song / Album Library Binding](screenshots/screen2_en.png)
 ![Detachable 12-Band Precision PEQ with Live RTA & Frequency Audition](screenshots/screen3_en.png)
-![LiveMaster Step-by-Step Sound Sculpting](screenshots/screen4_en.png)
-![Offline FLAC / WAV / MP3 Audio Copy Export for Car & Phone](screenshots/screen5_en.png)
+![Foobar-Style Track Info Pane: Metadata, Bitrate, Sample Count & CUE Layout](screenshots/screen4_en.png)
 
 ---
 
@@ -76,7 +74,7 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
 * **Loudness-Matched Instant A/B Comparison** — toggle Hearing Passport, Headphone EQ, or full bypass without misleading volume jumps (from the main window or the system-tray mini-controller).
 * **10 Languages** — English, Russian, Ukrainian, German, French, Spanish, Italian, Portuguese, Chinese, and Japanese.
 
-![Free Base Hearing Passport & 11,081 AutoEq Headphone Database](screenshots/screen2_en.png)
+![Free Base Hearing Passport & 11,081 AutoEq Headphone Database](screenshots/screen6_en.png)
 
 ---
 
@@ -88,9 +86,9 @@ In practice, a simple "preset generator" immediately hits four real-world walls 
 * **Live Audio Bridge & Hardware DAC PEQ Export** — route browser/streaming audio straight to your USB DAC in `WASAPI Exclusive`, or export combined 10-band Left/Right parametric EQ tables for hardware DSP DACs.
 * **Modular Dual-PiP Workspace & 5 Tactile Hardware Skins** — *Obsidian Studio*, *Braun Daylight*, *Titanium & Ice*, *Vintage 70s Silver*, and *Tube Glass*, 370+ 3D MilkDrop 2 shaders, simultaneous Visualizer PiP + Album Cover PiP windows, and full-window Cover Showcase.
 
-![Modular Desktop Layout: Detachable Playlist, Album Cover PiP & MilkDrop 2 3D PiP](screenshots/screen6_en.png)
-![Studio Playlist with Favorites & Classic 1970s Analog VU Meters](screenshots/screen7_en.png)
-![Cover Showcase, Floating MilkDrop 2 3D Shaders & System-Tray Mini-Controller](screenshots/screen8_en.png)
+![Modular 4-Window Desktop: Compact Player, Detachable Playlist, Album Cover PiP & MilkDrop 2 3D PiP](screenshots/screen5_en.png)
+![Free Base Mode: Quick Instrument Timbre, Loudness-Matched Layer Comparison & Live Spectrum](screenshots/screen7_en.png)
+![Free-Floating Draggable Mini-Bar & System-Tray Mini-Controller](screenshots/screen8_en.png)
 
 ---
 
