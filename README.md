@@ -10,6 +10,10 @@
       <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download from Microsoft Store" height="52" />
     </a>
   </p>
+  <p>
+    <a href="https://azon00.github.io/Personal-Sound-Studio/"><strong>🌐 Official Website</strong></a> &nbsp;·&nbsp;
+    <a href="https://alternativeto.net/software/personal-sound-studio/about/"><strong>💙 Find &amp; Like on AlternativeTo</strong></a>
+  </p>
 </div>
 
 ---
