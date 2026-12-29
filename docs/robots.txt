@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://azon00.github.io/Personal-Sound-Studio/sitemap.xml
